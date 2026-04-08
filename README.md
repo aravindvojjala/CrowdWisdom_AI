@@ -107,15 +107,10 @@ streamlit run app.py
 ```
 ---
 
-## 🌐 Deployment
-# Backend → Render
-# Frontend → Streamlit Cloud
-
 📸 Demo
 
 ⚠️ Notes
-Free Render services may sleep after inactivity
-First request may take ~30 seconds
+First request may take ~1 mins
 
 ## 👨‍💻 Author
 Aravind
