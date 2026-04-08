@@ -1,0 +1,8 @@
+crewai
+openai
+python-dotenv
+faiss-cpu
+sentence-transformers
+requests
+fastapi
+uvicorn

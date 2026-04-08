@@ -1,0 +1,61 @@
+# 🔐 Environment Variables
+.env
+.env.*
+*.env
+
+# 🐍 Python Cache & Bytecode
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc.*
+
+# 📦 Virtual Environments
+venv/
+env/
+.venv/
+
+# 🧠 ML / Model Files
+*.h5
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+
+# SentenceTransformer cache (optional but recommended)
+sentence_transformers/
+.cache/
+
+# 📊 FAISS Index (optional)
+*.faiss
+*.index
+
+# 📁 Logs & Temp Files
+logs/
+*.log
+tmp/
+temp/
+
+# 🧪 Jupyter Notebook
+.ipynb_checkpoints/
+
+# 💻 IDE / Editor Files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# 📦 Build / Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# 🌐 Streamlit Cache
+.streamlit/secrets.toml
+
+# 🚀 Deployment
+render.yaml (optional if not used)
